@@ -1,0 +1,6 @@
+{
+  "name": "BEASTFORMERS: Свет против Тьмы",
+  "description": "3D-файтинг во вселенной BEASTFORMERS: дуэль Белой Пантеры Люмен и Чёрного Тигра Умбры на планете Фелис-Прайм с трансформациями Ядра Инстинкта.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
